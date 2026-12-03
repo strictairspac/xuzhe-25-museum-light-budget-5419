@@ -16,7 +16,7 @@ function updateRole(event: Event) {
     <header class="masthead">
       <RouterLink class="brand" to="/"><span class="brand-mark" aria-hidden="true">{{ meta.brand.slice(0, 1) }}</span>{{ meta.brand }}</RouterLink>
       <nav aria-label="业务模块"><RouterLink v-for="(path, index) in routes" :key="path" :to="path">{{ meta.modules[index] }}</RouterLink></nav>
-      <label class="switch-role">演示身份<select :value="app.state.role" @change="updateRole">
+      <label class="switch-role">演示身份<select data-testid="role-select" :value="app.state.role" @change="updateRole">
         <option v-for="item in roles" :key="item.value" :value="item.value">{{ item.label }}</option>
       </select></label>
     </header>

@@ -1,0 +1,142 @@
+/* 灯务离线交接页样式：沿用 base.css / layout.css 的设计令牌。 */
+
+.ho-flow { list-style: none; margin: 0 0 20px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.ho-flow li { display: flex; gap: 12px; align-items: flex-start; background: var(--panel); border: 1px solid var(--line); padding: 16px; }
+.ho-flow-no { flex: none; width: 28px; height: 28px; display: grid; place-items: center; background: var(--accent); color: var(--inverse); font: 600 14px var(--code); }
+.ho-flow strong { font-size: 15px; }
+.ho-flow p { margin: 4px 0 0; font-size: 13px; line-height: 1.55; }
+
+.ho-panel-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; margin-bottom: 14px; }
+.ho-panel-head h2 { margin-bottom: 4px; }
+.ho-sub { margin: 0; font-size: 13.5px; max-width: 64ch; }
+
+.ho-import { margin-bottom: 4px; }
+.ho-file-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.file-drop { position: relative; display: flex; gap: 12px; align-items: center; border: 1px dashed var(--line); background: var(--bg); padding: 16px 18px; cursor: pointer; min-height: 78px; transition: border-color .15s ease, background .15s ease; }
+.file-drop:hover { border-color: var(--accent); background: var(--panel-strong); }
+.file-drop:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+.file-drop input[type=file] { position: absolute; inset: 0; width: 100%; height: 100%; min-height: 0; padding: 0; margin: 0; opacity: 0; cursor: pointer; }
+.file-drop input[type=file]:disabled { cursor: default; }
+.file-drop-body { display: grid; gap: 3px; min-width: 0; }
+.file-drop-body strong { font-size: 15px; }
+.file-drop-body small { color: var(--muted); font-size: 12.5px; line-height: 1.5; }
+
+.ho-report { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 14px; }
+.ho-report-summary { font-size: 14px; margin-bottom: 10px; }
+.ho-report-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.ho-report-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; line-height: 1.55; }
+.ho-report-list em { color: var(--muted); font-style: normal; }
+.ho-report-error span { color: var(--warn); }
+
+.ho-series-tabs { display: flex; gap: 10px; flex-wrap: wrap; margin: 22px 0; }
+.ho-series-tab { display: grid; gap: 2px; text-align: left; padding: 10px 14px; background: var(--panel); border: 1px solid var(--line); color: var(--fg); min-width: 220px; max-width: 360px; }
+.ho-series-tab strong { font-size: 14px; overflow-wrap: anywhere; }
+.ho-series-tab small { color: var(--muted); font-size: 12px; }
+.ho-series-tab.active { border-color: var(--accent); border-left: 4px solid var(--accent); padding-left: 11px; background: var(--panel-strong); }
+
+.handoff-grid { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr); gap: 20px; align-items: start; }
+.handoff-col { display: grid; gap: 20px; min-width: 0; }
+
+.ho-role-tip { font-size: 13px; background: var(--panel-strong); padding: 9px 12px; border-left: 3px solid var(--accent); margin: 0 0 14px; }
+.ho-inline-btn { background: none; border: 0; padding: 0; color: var(--accent); font-weight: 600; text-decoration: underline; cursor: pointer; font-size: inherit; }
+
+.ho-draft-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; margin: 14px 0; }
+.ho-run-pick { display: grid; gap: 4px; font-size: 12.5px; color: var(--muted); min-width: 220px; flex: 1 1 220px; }
+.ho-run-pick select { min-height: 36px; font-size: 13px; }
+.ho-draft-tools .app-button, .ho-version-head .app-button { min-height: 34px !important; padding-inline: 11px !important; font-size: 12.5px !important; }
+
+.ho-draft-lines { display: grid; gap: 12px; margin-top: 6px; }
+.ho-draft-line { border: 1px solid var(--line); background: var(--bg); padding: 14px; display: grid; gap: 12px; }
+.ho-draft-line-head { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.ho-draft-line-head strong { font-size: 14px; }
+.ho-draft-line-head .ho-remove { margin-left: auto; }
+.ho-draft-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 12px; }
+.ho-draft-grid .ho-wide { grid-column: 1 / -1; }
+.ho-draft-grid .field > span { font-size: 12.5px; }
+.ho-draft-grid input, .ho-draft-grid textarea { min-height: 38px; font-size: 13.5px; }
+.ho-empty-lines { border: 1px dashed var(--line); padding: 18px; text-align: center; color: var(--muted); font-size: 13.5px; margin: 0; }
+
+.ho-issue-row { margin-top: 16px; }
+.ho-seal-note { font-size: 12.5px; color: var(--muted); margin: 10px 0 0; line-height: 1.6; }
+.ho-success { color: var(--good); font-size: 13.5px; background: color-mix(in oklch, var(--good) 12%, var(--panel)); border: 1px solid color-mix(in oklch, var(--good) 35%, var(--line)); padding: 10px 12px; margin: 12px 0 0; }
+
+.ho-exec-empty { border: 1px dashed var(--line); padding: 22px; }
+.ho-exec-empty p:last-child { margin-bottom: 0; }
+code { font-family: var(--code); font-size: .92em; background: var(--panel-strong); padding: 1px 5px; border-radius: 2px; }
+
+.ho-active-order { border: 1px solid var(--line); background: var(--panel-strong); padding: 16px; margin-bottom: 14px; }
+.ho-active-head h3 { margin-bottom: 6px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 18px; }
+.ho-version-tag { font-family: var(--code); font-size: 13px; background: var(--accent); color: var(--inverse); padding: 2px 8px; }
+.ho-meta-line { font-size: 12.5px; color: var(--muted); margin: 2px 0; overflow-wrap: anywhere; }
+.ho-seal-ok { color: var(--good); font-weight: 600; margin-left: 6px; }
+.ho-order-note { font-size: 13px; margin: 6px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.ho-progress-track { height: 8px; background: var(--line); margin: 12px 0 6px; overflow: hidden; }
+.ho-progress-fill { display: block; height: 100%; background: var(--good); transition: width .25s ease; }
+.ho-progress-text { font-size: 12.5px; color: var(--muted); margin: 0; }
+
+.ho-exec-lines { display: grid; gap: 12px; }
+.ho-exec-line { border: 1px solid var(--line); background: var(--panel); padding: 15px; display: grid; gap: 8px; }
+.ho-exec-line-head { display: flex; gap: 12px; align-items: flex-start; }
+.ho-line-no { flex: none; font: 600 13px var(--code); color: var(--accent); border: 1px solid var(--line); padding: 3px 7px; background: var(--bg); }
+.ho-exec-title { flex: 1; min-width: 0; }
+.ho-exec-title h3 { font-size: 16px; margin: 0 0 3px; }
+.ho-line-detail { font-size: 13px; margin: 0; overflow-wrap: anywhere; }
+.ho-copy-line { font-size: 12.5px; color: var(--muted); margin: 0; }
+.ho-line-footer { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; flex-wrap: wrap; border-top: 1px dashed var(--line); padding-top: 10px; }
+.ho-receipt-info { display: grid; gap: 2px; min-width: 0; }
+.ho-receipt-id { font: 600 12.5px var(--code); color: var(--good); }
+.ho-carried-note, .ho-reconfirm-note { color: var(--warn); font-size: 12.5px; line-height: 1.55; }
+.ho-pending-info { display: grid; gap: 8px; justify-items: start; }
+.ho-exec-actions { margin-top: 16px; }
+
+.ho-rules ul { margin: 0; padding-left: 20px; display: grid; gap: 8px; font-size: 13.5px; color: var(--muted); line-height: 1.6; }
+.ho-rules strong { color: var(--fg); }
+
+.handoff-grid + .ho-history { margin-top: 20px; }
+.ho-exec-empty code { white-space: nowrap; }
+
+.ho-stale-box { border: 1px solid color-mix(in oklch, var(--warn) 45%, var(--line)); background: color-mix(in oklch, var(--warn) 9%, var(--panel)); padding: 12px 14px; margin-bottom: 14px; }
+.ho-stale-box h3 { font-size: 14px; margin-bottom: 6px; color: var(--warn); }
+.ho-stale-note { font-size: 13px; margin: 0 0 6px; line-height: 1.6; }
+.ho-stale-note:last-child { margin-bottom: 0; }
+
+.ho-version-list { display: grid; gap: 12px; }
+.ho-version-card { border: 1px solid var(--line); background: var(--bg); padding: 14px; }
+.ho-version-card.current { border-color: var(--accent); box-shadow: inset 3px 0 0 var(--accent); background: var(--panel); }
+.ho-version-head { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; margin-bottom: 10px; }
+.ho-version-head h3 { font-size: 16px; margin: 0 0 4px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.ho-current-tag { font-size: 11px; font-weight: 600; color: var(--inverse); background: var(--good); padding: 2px 7px; }
+.ho-archived-tag { font-size: 11px; color: var(--muted); background: var(--panel-strong); border: 1px solid var(--line); padding: 1px 7px; }
+.ho-version-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.ho-version-lines li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(280px, 1.1fr); gap: 10px; align-items: center; border-top: 1px solid var(--line); padding: 8px 0; font-size: 13px; }
+.ho-version-lines li:first-child { border-top: 0; }
+.ho-version-line-name { font-weight: 600; overflow-wrap: anywhere; }
+.ho-version-line-name code { color: var(--accent); }
+.ho-version-line-window { color: var(--muted); font-size: 12.5px; overflow-wrap: anywhere; }
+.ho-version-lines .pill { white-space: normal; line-height: 1.4; justify-self: start; }
+
+.ho-ledger { margin-top: 18px; }
+.ho-ledger h3 { font-size: 15px; }
+.ho-ledger table { min-width: 860px; }
+.ho-ledger td { white-space: normal; vertical-align: middle; }
+.ho-ledger th:nth-child(1), .ho-ledger td:nth-child(1) { width: 150px; }
+.ho-ledger th:nth-child(3), .ho-ledger td:nth-child(3) { width: 64px; text-align: center; }
+.ho-ledger th:nth-child(4), .ho-ledger td:nth-child(4) { width: 185px; }
+.ho-ledger th:nth-child(5), .ho-ledger td:nth-child(5) { width: 150px; }
+.ho-ledger .pill { white-space: normal; text-align: left; line-height: 1.45; padding-block: 4px; }
+.ho-ledger .ho-ledger-empty { text-align: center; color: var(--muted); padding: 18px; }
+
+.legacy-handoff { margin-top: 20px; }
+.ho-legacy-grid { margin-top: 8px; }
+
+@media (max-width: 1080px) {
+  .handoff-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 760px) {
+  .ho-flow { grid-template-columns: 1fr; }
+  .ho-file-row { grid-template-columns: 1fr; }
+  .ho-draft-grid { grid-template-columns: minmax(0, 1fr); }
+  .ho-version-lines li { grid-template-columns: 1fr; }
+  .ho-panel-head { flex-direction: column; }
+  .ho-version-head { flex-direction: column; }
+}
